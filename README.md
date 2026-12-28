@@ -1,5 +1,7 @@
 # Godly SMP
 
+By [farukos](https://github.com/farukos).
+
 A Minecraft Java SMP with custom "Godly" items, events and a Discord server.
 
 ## What's in this repo
@@ -8,7 +10,7 @@ A Minecraft Java SMP with custom "Godly" items, events and a Discord server.
 |---|---|
 | `GodlySMP-GoldBlack-3D.zip` (gold and black 3D resource pack) | Included |
 | GodlySMP Paper plugin | Not uploaded yet |
-| Godly Vault event | Not uploaded yet |
+| Godly Vault event | Early version in [GodlyVault](https://github.com/farukos/GodlyVault) |
 
 ## Resource pack
 
@@ -44,15 +46,7 @@ This is the intended feature set. The code is not in this repo yet.
 - Normal maces get a 20 second cooldown
 - Normal spear lunge gets a 5 second cooldown
 
-## Godly Vault event design
+## Godly Vault event
 
-A parkour vault event. The code is not in this repo yet.
-
-- Three paid entry tiers: Easy, Medium, Hard, each with a different price
-- Admin starts the event, and players are locked in
-- 5 themed levels with checkpoints
-- No fall death and no PvP
-- Only the marked emerald, gold and diamond blocks can be broken
-- Gateways open automatically
-- Secret buttons chain across levels, and the Hard vault opens only through them
-- `/undo` restores the terrain
+A parkour vault event with three paid difficulties, five levels, secret buttons and terrain restore.
+The code, download and setup guide are in [GodlyVault](https://github.com/farukos/GodlyVault).
